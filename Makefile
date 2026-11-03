@@ -18,3 +18,4 @@ format:  ## Format code with ruff
 clean:  ## Remove caches
 	find . -name __pycache__ -not -path "./.venv/*" -prune -exec rm -rf {} +
 	rm -rf .mypy_cache .ruff_cache
+	rm -rf .venv/

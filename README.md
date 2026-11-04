@@ -12,9 +12,16 @@ uv sync
 
 ## Usage
 
+1. Test the script demo:
+
 ```bash
 uv run scripts/demo.py
 ```
+
+2. Run the ingestion pipeline to generate the merged dataset:
+
+```bash
+make run
 
 ## Project structure
 

@@ -6,7 +6,7 @@
 
 Copy this file into your project folder and run:
 
-    uv run download_data.py
+    cd scripts && uv run download_data.py
 
 Files are saved to `../data/` (relative to this script) and overwritten if
 they already exist. Only the Python standard library is used.

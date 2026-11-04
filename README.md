@@ -1,0 +1,28 @@
+# do_course04
+
+Python project for the emlyon business school Python programming course (course 04): ingest and merge patient and visit data, then analyse it in a notebook.
+
+## Installation
+
+```bash
+git clone https://github.com/emlyon-hids-python-2026/do_course04.git
+cd do_course04
+uv sync
+```
+
+## Usage
+
+```bash
+uv run scripts/demo.py
+```
+
+## Project structure
+
+- `data/`: datasets (not tracked by git)
+- `notebooks/`: Jupyter notebooks
+- `scripts/`: Python scripts
+- `src/`: Python package
+
+## Author
+
+Cao Tri DO <do@em-lyon.com>

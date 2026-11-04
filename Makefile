@@ -10,6 +10,7 @@ demo:  ## Run the demo script
 	uv run scripts/demo.py
 
 run:  ## Run the ingestion pipeline
+	cd scripts && uv run download_data.py
 	cd scripts && uv run main_ingest_data.py
 
 lint:  ## Check code with ruff
